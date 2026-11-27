@@ -27,6 +27,7 @@ public partial class MainForm : Form
 
     private void MainForm_Shown(object? sender, EventArgs e)
     {
+        _splitContainer.SplitterDistance = 430;
         var yuklemeSonucu = _depoServisi.VarsayilanDosyadanYukle();
         DurumGuncelle(yuklemeSonucu.Mesaj, !yuklemeSonucu.Basarili);
         NotListesiniYenile();

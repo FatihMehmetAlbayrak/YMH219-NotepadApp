@@ -1,3 +1,4 @@
+#nullable enable
 using System.Drawing;
 using System.Windows.Forms;
 using YMH219_NotepadApp.Models;
@@ -249,11 +250,11 @@ partial class MainForm
 
         _lblUygulamaAltBaslik = new Label
         {
-            Text = "Dosya İşlemleri (StreamReader / StreamWriter) • JSON & XML Serileştirme • RichTextBox • Kategori & Etiket Yönetimi",
-            Font = new Font("Segoe UI", 8.75F, FontStyle.Regular),
+            Text = "System.IO (StreamReader/StreamWriter) • JSON & XML Serileştirme • RichTextBox • Kategori & Etiketler",
+            Font = new Font("Segoe UI", 8.25F, FontStyle.Regular),
             ForeColor = Color.FromArgb(148, 163, 184),
             AutoSize = true,
-            Location = new Point(18, 39)
+            Location = new Point(18, 41)
         };
 
         var sagKontrolLayout = new FlowLayoutPanel
